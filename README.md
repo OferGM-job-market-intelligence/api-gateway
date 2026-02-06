@@ -1,2 +1,6 @@
-# api-gateway
-API Gateway (Bun.js/TypeScript) - Unified GraphQL + REST + WebSocket API
+# API Gateway
+
+Unified GraphQL + REST + WebSocket API.
+
+**Tech**: Bun.js, GraphQL Yoga, Hono  
+**Status**: Ready for Week 9 implementation
